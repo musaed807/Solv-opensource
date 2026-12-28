@@ -1,0 +1,16 @@
+{
+  "name": "SOLV CARD Audio Console",
+  "short_name": "SOLV CARD",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090807",
+  "theme_color": "#090807",
+  "icons": [
+    {
+      "src": "solv-card.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
