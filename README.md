@@ -19,6 +19,7 @@ A mobile-friendly browser audio console. All audio processing happens locally in
 3. In GitHub, open Settings → Pages.
 4. Choose Deploy from a branch, select `main` and `/ (root)`, then Save.
 5. Open the Pages URL over HTTPS.
+6. Keep all files together in the same folder; do not create an `assets` folder.
 
 ## Use
 
@@ -32,6 +33,7 @@ A mobile-friendly browser audio console. All audio processing happens locally in
 
 - The project uses the Web Audio API; supported codecs depend on the browser.
 - Microphone access requires HTTPS (GitHub Pages provides HTTPS) and explicit browser permission.
+- On iPhone, save a WhatsApp voice note to the Files app, then choose it in SOLV CARD to process that recording. iOS Safari cannot insert browser effects into WhatsApp calls, WhatsApp playback, or the system microphone route.
 - Noise Gate is a dynamics gate, not AI noise removal.
 - Voice Effects are creative tone/filter presets, not voice cloning or professional formant conversion.
 - Room modes use generated impulse responses and are approximate effects, not measured acoustic spaces.
